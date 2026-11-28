@@ -1,7 +1,7 @@
 {
   "meta": {
     "login": "yasunosubaru",
-    "generated_at": "2026-11-28T08:01:33Z",
+    "generated_at": "2026-11-28T20:17:59Z",
     "generator": "github-profile-dashboard/1",
     "repo_source": "graphql",
     "contributions_source": "github.com public calendar"
@@ -18,11 +18,11 @@
       "from": "2025-11-29",
       "to": "2026-11-28"
     },
-    "total": 958,
-    "active_days": 43,
-    "avg_per_day": 2.62,
-    "avg_per_active_day": 22.3,
-    "current_streak": 1,
+    "total": 985,
+    "active_days": 44,
+    "avg_per_day": 2.7,
+    "avg_per_active_day": 22.4,
+    "current_streak": 2,
     "longest_streak": 8,
     "best_day": {
       "date": "2026-10-14",
@@ -1487,7 +1487,7 @@
       },
       {
         "date": "2026-11-28",
-        "count": 0
+        "count": 27
       }
     ],
     "by_month": [
@@ -1541,36 +1541,11 @@
       },
       {
         "month": "2026-11",
-        "count": 315
+        "count": 342
       }
     ]
   },
   "repos": [
-    {
-      "name": "yasunosubaru",
-      "description": "GitHub profile: a self-updating live dashboard rendered by GitHub Actions",
-      "url": "https://github.com/yasunosubaru/yasunosubaru",
-      "stars": 0,
-      "forks": 0,
-      "created_at": "2026-10-20T09:36:45Z",
-      "pushed_at": "2026-11-27T21:27:14Z",
-      "archived": false,
-      "primary_language": "Python",
-      "primary_language_color": "#3572A5",
-      "topics": [],
-      "languages": [
-        {
-          "name": "Python",
-          "bytes": 41764,
-          "color": "#3572A5"
-        },
-        {
-          "name": "PowerShell",
-          "bytes": 620,
-          "color": "#012456"
-        }
-      ]
-    },
     {
       "name": "field-station-agent",
       "description": "野外台站智能体（Python 纯标准库）＋ NovAtel Application Suite 2.11.0 的完全逆向与重实现（零依赖 TypeScript + 单文件 WinForms/WebView2 GUI，可连 OEM729）。文档、测试与每个对外数字都能由脚本回源。",
@@ -1578,7 +1553,7 @@
       "stars": 0,
       "forks": 0,
       "created_at": "2026-10-13T04:46:39Z",
-      "pushed_at": "2026-11-27T15:59:06Z",
+      "pushed_at": "2026-11-28T13:39:17Z",
       "archived": false,
       "primary_language": "TypeScript",
       "primary_language_color": "#3178c6",
@@ -1617,7 +1592,7 @@
         },
         {
           "name": "JavaScript",
-          "bytes": 1636502,
+          "bytes": 1636589,
           "color": "#f1e05a"
         },
         {
@@ -1627,7 +1602,7 @@
         },
         {
           "name": "HTML",
-          "bytes": 546656,
+          "bytes": 548253,
           "color": "#e34c26"
         },
         {
@@ -1654,6 +1629,31 @@
           "name": "C",
           "bytes": 2005,
           "color": "#555555"
+        }
+      ]
+    },
+    {
+      "name": "yasunosubaru",
+      "description": "GitHub profile: a self-updating live dashboard rendered by GitHub Actions",
+      "url": "https://github.com/yasunosubaru/yasunosubaru",
+      "stars": 0,
+      "forks": 0,
+      "created_at": "2026-10-20T09:36:45Z",
+      "pushed_at": "2026-11-28T08:02:06Z",
+      "archived": false,
+      "primary_language": "Python",
+      "primary_language_color": "#3572A5",
+      "topics": [],
+      "languages": [
+        {
+          "name": "Python",
+          "bytes": 41764,
+          "color": "#3572A5"
+        },
+        {
+          "name": "PowerShell",
+          "bytes": 620,
+          "color": "#012456"
         }
       ]
     },
@@ -2581,9 +2581,9 @@
     }
   ],
   "counts": {
-    "pull_requests": 69,
+    "pull_requests": 79,
     "issues": 79,
-    "merged_pull_requests": 67
+    "merged_pull_requests": 75
   },
   "showcase": [
     {
@@ -2593,7 +2593,7 @@
       "stars": 0,
       "language": "TypeScript",
       "language_color": "#3178c6",
-      "pushed_at": "2026-11-27T15:59:06Z"
+      "pushed_at": "2026-11-28T13:39:17Z"
     },
     {
       "name": "oscilloscope-simulator",
@@ -2662,7 +2662,7 @@
     },
     {
       "name": "JavaScript",
-      "bytes": 2111142,
+      "bytes": 2111229,
       "color": "#f1e05a",
       "pct": 4.8
     },
@@ -2692,7 +2692,7 @@
     },
     {
       "name": "HTML",
-      "bytes": 841140,
+      "bytes": 842737,
       "color": "#e34c26",
       "pct": 1.9
     },
@@ -2855,7 +2855,7 @@
       "pct": 4.0
     }
   ],
-  "language_total_bytes": 44231940,
+  "language_total_bytes": 44233624,
   "topics": [
     {
       "name": "windows",
