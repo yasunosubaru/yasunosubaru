@@ -7,28 +7,30 @@
   <rect x="0" y="0" width="600" height="330" fill="var(--card)" rx="18" stroke="var(--border)" stroke-width="1" filter="url(#shadow)"/>
   <text x="32" y="48" font-family="ui-sans-serif, -apple-system, &quot;Segoe UI&quot;, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans SC&quot;, Roboto, Helvetica, Arial, sans-serif" font-size="20" fill="var(--ink)" font-weight="600">月度活跃</text>
   <text x="568" y="48" font-family="ui-monospace, &quot;Cascadia Mono&quot;, &quot;SF Mono&quot;, SFMono-Regular, Menlo, Consolas, &quot;Liberation Mono&quot;, monospace" font-size="14" fill="var(--muted)" text-anchor="end">自注册以来</text>
-  <rect x="57" y="264" width="26" height="4" fill="var(--grad-a)" rx="6"/>
-  <text x="70" y="254" font-family="ui-monospace, &quot;Cascadia Mono&quot;, &quot;SF Mono&quot;, SFMono-Regular, Menlo, Consolas, &quot;Liberation Mono&quot;, monospace" font-size="13" fill="var(--muted)" text-anchor="middle">1</text>
-  <text x="70" y="294" font-family="ui-monospace, &quot;Cascadia Mono&quot;, &quot;SF Mono&quot;, SFMono-Regular, Menlo, Consolas, &quot;Liberation Mono&quot;, monospace" font-size="13" fill="var(--faint)" text-anchor="middle">2月</text>
-  <rect x="109" y="264" width="26" height="4" fill="var(--border)" rx="6"/>
-  <text x="122" y="294" font-family="ui-monospace, &quot;Cascadia Mono&quot;, &quot;SF Mono&quot;, SFMono-Regular, Menlo, Consolas, &quot;Liberation Mono&quot;, monospace" font-size="13" fill="var(--faint)" text-anchor="middle">3月</text>
-  <rect x="161" y="264" width="26" height="4" fill="var(--border)" rx="6"/>
-  <text x="174" y="294" font-family="ui-monospace, &quot;Cascadia Mono&quot;, &quot;SF Mono&quot;, SFMono-Regular, Menlo, Consolas, &quot;Liberation Mono&quot;, monospace" font-size="13" fill="var(--faint)" text-anchor="middle">4月</text>
-  <rect x="213" y="264" width="26" height="4" fill="var(--border)" rx="6"/>
-  <text x="226" y="294" font-family="ui-monospace, &quot;Cascadia Mono&quot;, &quot;SF Mono&quot;, SFMono-Regular, Menlo, Consolas, &quot;Liberation Mono&quot;, monospace" font-size="13" fill="var(--faint)" text-anchor="middle">5月</text>
-  <rect x="265" y="264" width="26" height="4" fill="var(--border)" rx="6"/>
-  <text x="278" y="294" font-family="ui-monospace, &quot;Cascadia Mono&quot;, &quot;SF Mono&quot;, SFMono-Regular, Menlo, Consolas, &quot;Liberation Mono&quot;, monospace" font-size="13" fill="var(--faint)" text-anchor="middle">6月</text>
-  <rect x="317" y="264" width="26" height="4" fill="var(--border)" rx="6"/>
-  <text x="330" y="294" font-family="ui-monospace, &quot;Cascadia Mono&quot;, &quot;SF Mono&quot;, SFMono-Regular, Menlo, Consolas, &quot;Liberation Mono&quot;, monospace" font-size="13" fill="var(--faint)" text-anchor="middle">7月</text>
-  <rect x="369" y="264" width="26" height="4" fill="var(--border)" rx="6"/>
-  <text x="382" y="294" font-family="ui-monospace, &quot;Cascadia Mono&quot;, &quot;SF Mono&quot;, SFMono-Regular, Menlo, Consolas, &quot;Liberation Mono&quot;, monospace" font-size="13" fill="var(--faint)" text-anchor="middle">8月</text>
-  <rect x="421" y="230.81" width="26" height="37.19" fill="var(--grad-a)" rx="6"/>
-  <text x="434" y="220.81" font-family="ui-monospace, &quot;Cascadia Mono&quot;, &quot;SF Mono&quot;, SFMono-Regular, Menlo, Consolas, &quot;Liberation Mono&quot;, monospace" font-size="13" fill="var(--muted)" text-anchor="middle">112</text>
-  <text x="434" y="294" font-family="ui-monospace, &quot;Cascadia Mono&quot;, &quot;SF Mono&quot;, SFMono-Regular, Menlo, Consolas, &quot;Liberation Mono&quot;, monospace" font-size="13" fill="var(--faint)" text-anchor="middle">9月</text>
-  <rect x="473" y="92" width="26" height="176" fill="var(--grad-a)" rx="6"/>
-  <text x="486" y="82" font-family="ui-monospace, &quot;Cascadia Mono&quot;, &quot;SF Mono&quot;, SFMono-Regular, Menlo, Consolas, &quot;Liberation Mono&quot;, monospace" font-size="13" fill="var(--muted)" text-anchor="middle">530</text>
-  <text x="486" y="294" font-family="ui-monospace, &quot;Cascadia Mono&quot;, &quot;SF Mono&quot;, SFMono-Regular, Menlo, Consolas, &quot;Liberation Mono&quot;, monospace" font-size="13" fill="var(--faint)" text-anchor="middle">10月</text>
-  <rect x="525" y="154.43" width="26" height="113.57" fill="var(--grad-a)" rx="6"/>
-  <text x="538" y="144.43" font-family="ui-monospace, &quot;Cascadia Mono&quot;, &quot;SF Mono&quot;, SFMono-Regular, Menlo, Consolas, &quot;Liberation Mono&quot;, monospace" font-size="13" fill="var(--muted)" text-anchor="middle">342</text>
-  <text x="538" y="294" font-family="ui-monospace, &quot;Cascadia Mono&quot;, &quot;SF Mono&quot;, SFMono-Regular, Menlo, Consolas, &quot;Liberation Mono&quot;, monospace" font-size="13" fill="var(--faint)" text-anchor="middle">11月</text>
+  <rect x="54.64" y="264" width="26" height="4" fill="var(--grad-a)" rx="6"/>
+  <text x="67.64" y="254" font-family="ui-monospace, &quot;Cascadia Mono&quot;, &quot;SF Mono&quot;, SFMono-Regular, Menlo, Consolas, &quot;Liberation Mono&quot;, monospace" font-size="13" fill="var(--muted)" text-anchor="middle">1</text>
+  <text x="67.64" y="294" font-family="ui-monospace, &quot;Cascadia Mono&quot;, &quot;SF Mono&quot;, SFMono-Regular, Menlo, Consolas, &quot;Liberation Mono&quot;, monospace" font-size="13" fill="var(--faint)" text-anchor="middle">2月</text>
+  <rect x="101.91" y="264" width="26" height="4" fill="var(--border)" rx="6"/>
+  <text x="114.91" y="294" font-family="ui-monospace, &quot;Cascadia Mono&quot;, &quot;SF Mono&quot;, SFMono-Regular, Menlo, Consolas, &quot;Liberation Mono&quot;, monospace" font-size="13" fill="var(--faint)" text-anchor="middle">3月</text>
+  <rect x="149.18" y="264" width="26" height="4" fill="var(--border)" rx="6"/>
+  <text x="162.18" y="294" font-family="ui-monospace, &quot;Cascadia Mono&quot;, &quot;SF Mono&quot;, SFMono-Regular, Menlo, Consolas, &quot;Liberation Mono&quot;, monospace" font-size="13" fill="var(--faint)" text-anchor="middle">4月</text>
+  <rect x="196.45" y="264" width="26" height="4" fill="var(--border)" rx="6"/>
+  <text x="209.45" y="294" font-family="ui-monospace, &quot;Cascadia Mono&quot;, &quot;SF Mono&quot;, SFMono-Regular, Menlo, Consolas, &quot;Liberation Mono&quot;, monospace" font-size="13" fill="var(--faint)" text-anchor="middle">5月</text>
+  <rect x="243.73" y="264" width="26" height="4" fill="var(--border)" rx="6"/>
+  <text x="256.73" y="294" font-family="ui-monospace, &quot;Cascadia Mono&quot;, &quot;SF Mono&quot;, SFMono-Regular, Menlo, Consolas, &quot;Liberation Mono&quot;, monospace" font-size="13" fill="var(--faint)" text-anchor="middle">6月</text>
+  <rect x="291" y="264" width="26" height="4" fill="var(--border)" rx="6"/>
+  <text x="304" y="294" font-family="ui-monospace, &quot;Cascadia Mono&quot;, &quot;SF Mono&quot;, SFMono-Regular, Menlo, Consolas, &quot;Liberation Mono&quot;, monospace" font-size="13" fill="var(--faint)" text-anchor="middle">7月</text>
+  <rect x="338.27" y="264" width="26" height="4" fill="var(--border)" rx="6"/>
+  <text x="351.27" y="294" font-family="ui-monospace, &quot;Cascadia Mono&quot;, &quot;SF Mono&quot;, SFMono-Regular, Menlo, Consolas, &quot;Liberation Mono&quot;, monospace" font-size="13" fill="var(--faint)" text-anchor="middle">8月</text>
+  <rect x="385.55" y="230.81" width="26" height="37.19" fill="var(--grad-a)" rx="6"/>
+  <text x="398.55" y="220.81" font-family="ui-monospace, &quot;Cascadia Mono&quot;, &quot;SF Mono&quot;, SFMono-Regular, Menlo, Consolas, &quot;Liberation Mono&quot;, monospace" font-size="13" fill="var(--muted)" text-anchor="middle">112</text>
+  <text x="398.55" y="294" font-family="ui-monospace, &quot;Cascadia Mono&quot;, &quot;SF Mono&quot;, SFMono-Regular, Menlo, Consolas, &quot;Liberation Mono&quot;, monospace" font-size="13" fill="var(--faint)" text-anchor="middle">9月</text>
+  <rect x="432.82" y="92" width="26" height="176" fill="var(--grad-a)" rx="6"/>
+  <text x="445.82" y="82" font-family="ui-monospace, &quot;Cascadia Mono&quot;, &quot;SF Mono&quot;, SFMono-Regular, Menlo, Consolas, &quot;Liberation Mono&quot;, monospace" font-size="13" fill="var(--muted)" text-anchor="middle">530</text>
+  <text x="445.82" y="294" font-family="ui-monospace, &quot;Cascadia Mono&quot;, &quot;SF Mono&quot;, SFMono-Regular, Menlo, Consolas, &quot;Liberation Mono&quot;, monospace" font-size="13" fill="var(--faint)" text-anchor="middle">10月</text>
+  <rect x="480.09" y="154.43" width="26" height="113.57" fill="var(--grad-a)" rx="6"/>
+  <text x="493.09" y="144.43" font-family="ui-monospace, &quot;Cascadia Mono&quot;, &quot;SF Mono&quot;, SFMono-Regular, Menlo, Consolas, &quot;Liberation Mono&quot;, monospace" font-size="13" fill="var(--muted)" text-anchor="middle">342</text>
+  <text x="493.09" y="294" font-family="ui-monospace, &quot;Cascadia Mono&quot;, &quot;SF Mono&quot;, SFMono-Regular, Menlo, Consolas, &quot;Liberation Mono&quot;, monospace" font-size="13" fill="var(--faint)" text-anchor="middle">11月</text>
+  <rect x="527.36" y="264" width="26" height="4" fill="var(--border)" rx="6"/>
+  <text x="540.36" y="294" font-family="ui-monospace, &quot;Cascadia Mono&quot;, &quot;SF Mono&quot;, SFMono-Regular, Menlo, Consolas, &quot;Liberation Mono&quot;, monospace" font-size="13" fill="var(--faint)" text-anchor="middle">12月</text>
 </svg>
